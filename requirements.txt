@@ -1,0 +1,9 @@
+# Dependencies inferred from source imports; historical versions not verified.
+numpy
+scipy
+scikit-image
+scikit-learn
+Pillow
+matplotlib
+torch
+torchvision
